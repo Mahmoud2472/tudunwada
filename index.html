@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Imam Malik Science & Tahfiz College</title>
+  <meta name="description" content="Imam Malik Science & Tahfiz College — Admissions, fees payment, and student portal." />
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+
+  <!-- Simple CSS (self-contained) -->
+  <style>
+    :root{
+      --accent:#0b5b8a;
+      --muted:#6b7280;
+      --card:#ffffff;
+      --bg:#f4f7fb;
+      --pad:18px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:#0b1720;line-height:1.45}
+    .container{max-width:1000px;margin:28px auto;padding:0 18px}
+
+    header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:64px;height:64px;border-radius:8px;background:linear-gradient(135deg,var(--accent),#2c8db2);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700}
+    nav{display:flex;gap:8px;flex-wrap:wrap}
+    a.btn{background:var(--accent);color:#fff;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600}
+    a.ghost{background:transparent;color:var(--accent);border:1px solid rgba(11,91,138,0.12);padding:8px 12px;border-radius:9px;text-decoration:none}
+
+    .hero{display:grid;grid-template-columns:1fr;gap:18px;align-items:center;margin:20px 0;padding:22px;border-radius:12px;background:linear-gradient(180deg, #fff, #fbfdff);box-shadow:0 6px 18px rgba(10,30,60,0.04)}
+    .hero h1{margin:0;font-size:1.6rem;color:var(--accent)}
+    .hero p{margin:6px 0;color:var(--muted)}
+
+    .columns{display:grid;grid-template-columns:1fr 320px;gap:18px;margin-top:16px}
+    .card{background:var(--card);padding:var(--pad);border-radius:12px;box-shadow:0 8px 20px rgba(12,24,40,0.04)}
+    .small{font-size:0.95rem;color:var(--muted)}
+
+    .classes-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+    .chip{background:#f1f6fb;padding:6px 10px;border-radius:999px;font-weight:600;color:var(--accent);font-size:0.9rem}
+
+    form .field{margin-bottom:12px}
+    label{display:block;font-weight:600;margin-bottom:6px}
+    input[type="text"], input[type="email"], select, textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #e6eef6;background:#fbfdff}
+    textarea{min-height:110px;resize:vertical}
+    .row{display:flex;gap:10px}
+    .row .col{flex:1}
+
+    .pay-row{display:flex;gap:8px;flex-wrap:wrap}
+    .pay-row a{flex:1;text-align:center;padding:10px;border-radius:10px;text-decoration:none;font-weight:700}
+    .pay-app{background:#ffb830;color:#1b1b1b}
+    .pay-term{background:#08a6a3;color:#fff}
+
+    footer{margin:30px 0;text-align:center;color:var(--muted);font-size:0.9rem}
+
+    /* Responsive */
+    @media(min-width:860px){ .hero{grid-template-columns:1fr 360px} .columns{grid-template-columns:1fr 360px} }
+    @media(max-width:600px){ nav{display:none} header{justify-content:space-between} .columns{grid-template-columns:1fr} }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">IM</div>
+        <div>
+          <div style="font-weight:800">Imam Malik Science & Tahfiz College</div>
+          <div class="small">Karefa Road Tudun Wada Dankadai, Kano State</div>
+        </div>
+      </div>
+
+      <nav aria-label="Main navigation">
+        <a class="ghost" href="#about">About</a>
+        <a class="ghost" href="#admissions">Admissions</a>
+        <a class="ghost" href="#fees">Fees</a>
+        <a class="ghost" href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero card" aria-labelledby="heroTitle">
+      <div>
+        <h1 id="heroTitle">Education with discipline & science focus</h1>
+        <p>Quality secondary education combining science and Tahfiz. Admissions open for JSS 1 - JSS 3 classes. Apply online and pay application or term fees securely.</p>
+
+        <div style="margin-top:12px" class="small">
+          <strong>Phone:</strong> +234711748311 &nbsp; • &nbsp;
+          <strong>Email:</strong> maitechitservices6@gmail.com
+        </div>
+
+        <div style="margin-top:14px" class="classes-list" aria-hidden="false">
+          <div class="chip">JSS 1A</div>
+          <div class="chip">JSS 1B</div>
+          <div class="chip">JSS 2A</div>
+          <div class="chip">JSS 2B</div>
+          <div class="chip">JSS 3A</div>
+          <div class="chip">JSS 3B</div>
+        </div>
+      </div>
+
+      <div style="text-align:center">
+        <!-- Replace with your image: assets/school.jpg -->
+        <img id="schoolImage" src="assets/school-placeholder.jpg" alt="Imam Malik School" style="width:100%;height:220px;object-fit:cover;border-radius:10px;border:1px solid #eaf1f8"/>
+        <div style="font-size:0.9rem;color:var(--muted);margin-top:8px">Add your school photos in <code>assets/</code> and replace the file name.</div>
+      </div>
+    </section>
+
+    <div class="columns">
+      <main>
+        <section id="about" class="card" aria-labelledby="aboutTitle">
+          <h2 id="aboutTitle">About the school</h2>
+          <p class="small">Imam Malik Science & Tahfiz College provides a balanced curriculum of science and Qur'anic studies. Our aim is to give students both academic excellence and strong moral values.</p>
+        </section>
+
+        <section id="admissions" class="card" aria-labelledby="admTitle" style="margin-top:14px">
+          <h2 id="admTitle">Admissions — Apply online</h2>
+          <p class="small">Complete the application form below. After submitting, use the application fee button to pay ₦1,200 (application fee).</p>
+
+          <!-- Admissions form (static) -->
+          <form id="applyForm" onsubmit="return submitApplication(event)">
+            <div class="row">
+              <div class="col field">
+                <label for="fullname">Full name</label>
+                <input id="fullname" name="fullname" type="text" required placeholder="Candidate full name" />
+              </div>
+              <div class="col field">
+                <label for="dob">Date of birth</label>
+                <input id="dob" name="dob" type="text" required placeholder="YYYY-MM-DD" />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="classSelect">Applying for class</label>
+              <select id="classSelect" name="classSelect" required>
+                <option value="">Select class</option>
+                <option>JSS 1A</option>
+                <option>JSS 1B</option>
+                <option>JSS 2A</option>
+                <option>JSS 2B</option>
+                <option>JSS 3A</option>
+                <option>JSS 3B</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="guardian">Guardian / Parent name</label>
+              <input id="guardian" name="guardian" type="text" required placeholder="Parent / Guardian" />
+            </div>
+
+            <div class="field">
+              <label for="email">Guardian email</label>
+              <input id="email" name="email" type="email" placeholder="parent@example.com" />
+            </div>
+
+            <div class="field">
+              <label for="notes">Any note (optional)</label>
+              <textarea id="notes" name="notes" placeholder="Short note or previous school"></textarea>
+            </div>
+
+            <div style="display:flex;gap:10px;align-items:center;margin-top:6px">
+              <button type="submit" class="btn">Submit application (save locally)</button>
+              <button type="button" class="ghost" onclick="downloadApplication()">Download copy</button>
+            </div>
+
+            <p class="small" style="margin-top:8px">After submitting, use the <strong>Pay application fee</strong> button below to complete payment.</p>
+          </form>
+        </section>
+
+        <section id="fees" class="card" aria-labelledby="feesTitle" style="margin-top:14px">
+          <h2 id="feesTitle">Pay fees</h2>
+          <p class="small">Application fee: <strong>₦1,200</strong></p>
+
+          <div class="pay-row" style="margin-top:8px">
+            <!-- Replace the href values if your Paystack links change -->
+            <a class="pay-app" id="payAppBtn" href="https://paystack.shop/pay/mxrl-hceiv" target="_blank" rel="noopener">Pay application fee ₦1,200</a>
+            <a class="pay-term" id="payTermBtn1" href="https://paystack.shop/pay/njvkcjper-" target="_blank" rel="noopener">Pay First Term fees</a>
+            <a class="pay-term" id="payTermBtn2" href="https://paystack.shop/pay/njvkcjper-" target="_blank" rel="noopener">Pay Second Term fees</a>
+            <a class="pay-term" id="payTermBtn3" href="https://paystack.shop/pay/njvkcjper-" target="_blank" rel="noopener">Pay Third Term fees</a>
+          </div>
+
+          <p class="small" style="margin-top:10px">Note: The term-fee links currently point to the same Paystack URL. Replace the links above with separate Paystack links for each term if you have them.</p>
+        </section>
+
+        <section id="faq" class="card" style="margin-top:14px">
+          <h3>Important notes</h3>
+          <ul class="small">
+            <li>Payment buttons open Paystack in a new tab. We do not process payments here — Paystack handles the transaction.</li>
+            <li>Applications are saved locally or can be downloaded as a text file (use the "Download copy" button).</li>
+            <li>If you later want an admin area, I can create a simple Supabase-powered backend to receive applications and record payments.</li>
+          </ul>
+        </section>
+      </main>
+
+      <aside>
+        <div class="card">
+          <h4>Contact</h4>
+          <p class="small"><strong>Address:</strong> Karefa Road Tudun Wada Dankadai, Kano State</p>
+          <p class="small"><strong>Phone:</strong> +234711748311</p>
+          <p class="small"><strong>Email:</strong> <a href="mailto:maitechitservices6@gmail.com">maitechitservices6@gmail.com</a></p>
+          <hr style="border:none;border-top:1px solid #eef6fb;margin:12px 0" />
+          <h4 style="margin-top:6px">Quick actions</h4>
+          <div style="display:flex;gap:8px;margin-top:8px">
+            <a class="ghost" href="#admissions">Apply</a>
+            <a class="ghost" href="mailto:maitechitservices6@gmail.com">Email</a>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <h4>Opening hours</h4>
+          <p class="small">Mon - Fri: 8:00am — 3:00pm</p>
+          <p class="small">Sat: 8:00am — 12:00pm</p>
+        </div>
+      </aside>
+    </div>
+
+    <footer id="contact" class="small">
+      © Imam Malik Science & Tahfiz College — Karefa Road Tudun Wada Dankadai, Kano State • Phone: +234711748311 • Email: maitechitservices6@gmail.com
+    </footer>
+  </div>
+
+  <!-- Simple script for local save / download -->
+  <script>
+    function submitApplication(e){
+      e.preventDefault();
+      const data = {
+        fullname: document.getElementById('fullname').value.trim(),
+        dob: document.getElementById('dob').value.trim(),
+        class: document.getElementById('classSelect').value,
+        guardian: document.getElementById('guardian').value.trim(),
+        email: document.getElementById('email').value.trim(),
+        notes: document.getElementById('notes').value.trim(),
+        submittedAt: new Date().toISOString()
+      };
+
+      // Save in localStorage (so user can refresh and keep data on their browser)
+      localStorage.setItem('imammalik_last_application', JSON.stringify(data));
+      alert('Application saved to your browser. Use "Download copy" to save to device, then pay the application fee.');
+
+      // Optionally auto-open the application fee link:
+      // window.open('https://paystack.shop/pay/mxrl-hceiv', '_blank');
+      return false;
+    }
+
+    function downloadApplication(){
+      const item = localStorage.getItem('imammalik_last_application');
+      if(!item){ alert('No saved application in this browser. Fill the form and click Submit first.'); return; }
+      const blob = new Blob([item], {type:'application/json'});
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'imammalik_application.json';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+    }
+
+    // Load placeholder image if not replaced
+    (function(){
+      const img = document.getElementById('schoolImage');
+      img.onerror = () => { img.src = 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360"><rect width="100%" height="100%" fill="#e9f6fb"/><text x="50%" y="50%" alignment-baseline="middle" text-anchor="middle" fill="#3a6f8f" font-size="20">Add your school photo at assets/school-placeholder.jpg</text></svg>'); }
+    })();
+  </script>
+</body>
+</html>
